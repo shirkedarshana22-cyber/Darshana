@@ -1,0 +1,20 @@
+TC_001
+
+Scenario:varify if the user is able to login with valid credential
+Pre-condition: user must already have an account created
+
+Required data: URL=https://demowenshop.tricentis.com/
+				Email= reshabpatel1997@gmail.com/ darshana.shirke22@gmail.com
+				Password= Reshab@12345/ Jiya@99677
+				
+				
+Steps:
+1. Launch browser(Chrome)
+2. Navigate to demowebshop
+3. click on login link
+4. enter an email and password
+5. click on login button
+6. click on acoount link(email name link)
+7. verify if user is naviagted to my account page
+8. click on logout link 
+9. verify if user is navigated to home page
